@@ -1,3 +1,12 @@
+## Introduction
+
+The Boost Software License specifies the terms and conditions of use for those Boost libraries that it covers.
+
+To avoid that Boost becomes unmanageable, we provide a common license under which all Boost libraries and files are covered.
+
+```
+Boost Software License - Version 1.0 - June 10th, 2017
+
 Permission is hereby granted, free of charge, to any person or organization
 obtaining a copy of the software and accompanying documentation covered by
 this license (the "Software") to use, reproduce, display, distribute,
@@ -19,3 +28,4 @@ SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE
 FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
