@@ -1,11 +1,13 @@
 ## Introduction
 
-The Boost Software License specifies the terms and conditions of use for those Boost libraries that it covers.
+The TS-Boost Software License specifies the terms and conditions of use for those Boost libraries that
+it covers.
 
-To avoid that Boost becomes unmanageable, we provide a common license under which all Boost libraries and files are covered.
+To avoid that TS-Boost becomes unmanageable, we provide a common license under which all TS-Boost libraries and
+files are covered.
 
 ```
-Boost Software License - Version 1.0 - June 10th, 2017
+TS-Boost Software License - Version 1.0 - June 10th, 2017
 
 Permission is hereby granted, free of charge, to any person or organization
 obtaining a copy of the software and accompanying documentation covered by
@@ -29,3 +31,64 @@ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
+
+## FAQ
+
+### How should TS-Boost programmers apply this license to source files?
+
+Add a comment based on the following template substituting appropriate text for the text in angle brackets ("< >"):
+
+```
+// Copyright (c) <2017> <Joe Coder>.
+// Distributed under the TS-Boost Software License, Version 1.0.
+// (See accompanying file LICENSE.md or copy at 
+// https://github.com/ts-boost/boost/wiki/License)
+```
+
+Please leave an empty line before and after the above comment block. It is fine if the copyright and license
+messages are not on different lines; in no case, there should be other intervening text. Do not include "All
+rights reserved" anywhere.
+
+Creativity in license reference language is strongly discouraged, but judicious changes in the use of whitespace
+are fine.
+
+### How should the license be applied to documentation files, instead?
+
+Very similarly to the way it is applied to source files: the user should see the very same text indicated in
+the template above, with the only difference that both the local and the web copy of `LICENSE.md` should be
+linked to.
+
+### Why is the "disclaimer" paragraph of the license entirely in uppercase?
+
+Capitalization of these particular provisions is a US legal mandate for consumer protection.
+
+### Does the copyright and license cover interfaces too?
+
+The conceptual interface to a library isn't covered. The particular representation expressed in type definitions
+are covered, as is the documentation, examples, test programs, and all the other material that goes into the
+library. A different implementation is free to use the same logical interface, however. Interface issues have
+been fought out in court several times; ask a lawyer for details.
+
+### Why doesn't the license prohibit the copyright holder from patenting the covered software?
+
+No one who distributes their code under the terms of this license could turn around and sue a user for
+patent infringement.
+
+### Why doesn't the copyright message say "All rights reserved"?
+
+It doesn't belong in the copyright notice for anything (software, electronic documentation, etc.) that is being licensed. It belongs in books that are sold where, in fact, all rights (e.g., to reproduce the book, etc.) are being reserved by the publisher or author.
+
+### Do I have to copyright/license trivial files?
+
+Even a test file that just contains an empty `main()` should have a copyright. Files without copyrights make
+corporate lawyers nervous, and that's a barrier to adoption. The more of Boost is uniformly copyrighted and licensed, the fewer problems people will have.
+
+### Can I use the TS-Boost license for my own projects outside TS-Boost?
+
+Sure; there are no restrictions on the use of the license itself.
+
+### Is the TS-Boost license ["Open Source"][1]?
+
+Yes.
+
+[1]: https://opensource.org/docs/osd
