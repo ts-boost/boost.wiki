@@ -58,6 +58,9 @@ Very similarly to the way it is applied to source files: the user should see the
 the template above, with the only difference that both the local and the web copy of `LICENSE.md` should be
 linked to.
 
+Note that the location of the local `LICENSE.md` needs to be indicated relatively to the position of your
+documentation file (`../LICENSE.md`, `../../LICENSE_1_0.md`, etc.)
+
 ### Why is the "disclaimer" paragraph of the license entirely in uppercase?
 
 Capitalization of these particular provisions is a US legal mandate for consumer protection.
