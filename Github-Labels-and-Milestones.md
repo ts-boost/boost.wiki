@@ -40,4 +40,20 @@ Issues are categorized into one of several types. Type labels are almost never u
 
 * **`Bug`**
 
-  The issue documents broken, incorrect, or confusing behavior. The label is always accompanied by a [severity label](#severity)
+  The issue documents broken, incorrect, or confusing behavior. The label is always accompanied by a [severity label](#severity).
+
+* **`Duplicate`**
+
+  The issue is a duplicate of another feature request or bug report.
+
+* **`Upstream Bug`**
+
+  The issue is a result of an upstream issue.
+
+* **`Question`**
+
+  The issue is more of a question than a request for new features or a report of broken features, but can sometimes lead to further discussion or changes of confusing or incongruous behavior or documentation.
+
+* **`Expected Behavior`**
+
+  The issue is a bug report of intended functionality.
