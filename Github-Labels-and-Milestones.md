@@ -163,3 +163,15 @@ Every pull request should receive a change label. These labels measure the quant
 * **`Expert Change`**
 
   - Needs specialized, in-depth review.
+
+### Test Status
+
+These labels relate to the status of the automated tests that run upon pull requests. If the test on a pull request fail and are not overridden by one of these labels, the pull request submitter needs to update the code or tests so that the tests pass and the pull request can be merged.
+
+* **`Lint`**
+
+  The pull request has passed all tests except for the code lint checker.
+
+* **`Tests Passed`**
+
+  The pull request has passed all tests even though some test results were negative. Sometimes the automated testing infrastructure will encounter internal errors unrelated to the code change in the pull request that cause test runs to fail. These errors can be caused by cloud host and network issues.
