@@ -57,3 +57,23 @@ Issues are categorized into one of several types. Type labels are almost never u
 * **`Expected Behavior`**
 
   The issue is a bug report of intended functionality.
+
+### Priority
+
+An issue’s priority is relative to its [functional area](#functional-area). If a bug report, for example, about `lists` indicates that all users of `lists` will encounter this bug, then a `P1` label will be applied, even though users who aren’t using `lists` will not encounter the bug. If a feature is requested by many users, it may be given a high priority.
+
+* **`P1`**
+
+  The issue will be seen by all users.
+
+* **`P2`**
+
+  The issue will be seen by most users.
+
+* **`P3`**
+
+  The issue will be seen by about half of the users.
+
+* **`P4`**
+
+  The issue will not be seen by most users. Usually, the issue is a very specific use case or corner case.
