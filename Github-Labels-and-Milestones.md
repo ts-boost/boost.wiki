@@ -108,6 +108,8 @@ Many major components of TS-Boost have corresponding Github labels. These labels
 
 These labels sort issues and pull requests according to the internal TS-Boost categories.
 
+* **`Functors and Higher-Order Programming`**
+
 ### Status
 
 Status labels are used to define and track the state of issues and pull requests. Not all potential statuses correspond to a label, but some statuses are common enough that labels have been created for them. If an issue has not been moved beyond the `Blocked` milestone, it is very likely that it will only have a status label.
