@@ -100,10 +100,44 @@ Severity labels are almost always only applied to issues labeled `Bug`.
 
 ### Functional Area
 
-Many major components of Boost have corresponding Github labels. These labels are applied to all issues and pull requests as is reasonably appropriate. They are useful in organizing issues and pull requests according to the source code relevant to the issues or to the source code changed by pull requests.
+Many major components of TS-Boost have corresponding Github labels. These labels are applied to all issues and pull requests as is reasonably appropriate. They are useful in organizing issues and pull requests according to the source code relevant to the issues or to the source code changed by pull requests.
 
 * **`Core`**
 
 ### Functional Category
 
-These labels sort issues and pull requests according to the internal Boost categories.
+These labels sort issues and pull requests according to the internal TS-Boost categories.
+
+### Status
+
+Status labels are used to define and track the state of issues and pull requests. Not all potential statuses correspond to a label, but some statuses are common enough that labels have been created for them. If an issue has not been moved beyond the `Blocked` milestone, it is very likely that it will only have a status label.
+
+* **`Cannot Reproduce`**
+
+  The issue is a bug and has been reviewed by a TS-Boost engineer, but it cannot be replicated with the provided information and context. Those involved with the bug will need to work through additional ideas until the bug can be isolated and verified.
+
+* **`Confirmed`**
+
+  The issue is a bug and has been confirmed by a TS-Boost enigneer, who often documents a minimal working example that reproduces the bug.
+
+* **`Fixed: Pending Verification`**
+
+  The issue is a bug and has been fixed by one or more pull requests, which should link to the issue. Closure of the issue is contingent upon confirmation of resolution from the submitter. If the submitter reports a negative confirmation, this label is removed. If no response is given after a few weeks, then the issue will be assumed fixed and closed.
+
+* **`Info needed`**
+
+  The issue needs more information before it can be verified and resolved. For a feature request, this may include a description of the use cases. Almost all bug reports need to include at least the versions of ts-boost/boost and its dependencies, the system type and version, commands used, debug logs, error messages, and relevant configs.
+
+* **`Pending Changes`**
+
+  The pull request needs additional changes before it can be merged.
+
+* **`Pending Discussion`**
+  
+  The issue or pull request needs more discussion before it can be closed and merged. The status of the issue or pull request is not clear or apparent enough for definite action be taken, or additional info from TS-Boost, the submitter, or another party has been requested.
+
+  If the issue is not a pull request, once the discussion has arrived at a cogent conclusion, this label will be removed and the issue will be accepted. If it is a pull request, the results of the discussion may require additional changes and thus, a `Pending Changes` label.
+
+* **`Won’t Fix for Now`**
+
+  The issue is legitimate, but it is not something the TS-Boost team is currently able or willing to fix or implement. Issues having this label may be revisited in the future.
