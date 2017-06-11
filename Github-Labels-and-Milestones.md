@@ -32,7 +32,7 @@ New issues will receive at least one label and a milestone, and new pull request
 
 ### Type
 
-Issues are categorized into one of several types. Type labels are almost never used for pull requests. Github treats pull requests like issues in many ways, so a pull request could be considered an issue with an implicit `Pull Request` type label applied.
+Issues are categorized into one of the several types. Type labels are almost never used for pull requests. Github treats pull requests like issues in many ways, so a pull request could be considered an issue with an implicit `Pull Request` type label applied.
 
 * **`Feature`**
 
@@ -120,7 +120,7 @@ Status labels are used to define and track the state of issues and pull requests
 
 * **`Confirmed`**
 
-  The issue is a bug and has been confirmed by a TS-Boost enigneer, who often documents a minimal working example that reproduces the bug.
+  The issue is a bug and has been confirmed by a TS-Boost engineer, who often documents a minimal working example that reproduces the bug.
 
 * **`Fixed: Pending Verification`**
 
@@ -174,7 +174,7 @@ These labels relate to the status of the automated tests that run upon pull requ
 
 * **`Tests Passed`**
 
-  The pull request has passed all tests even though some test results were negative. Sometimes the automated testing infrastructure will encounter internal errors unrelated to the code change in the pull request that cause test runs to fail. These errors can be caused by cloud host and network issues.
+  The pull request has passed all tests even though some test results were negative. Sometimes the automated testing infrastructure will encounter internal errors unrelated to the code change in the pull request that causes test runs to fail. These errors can be caused by cloud host and network issues.
 
 ### Other
 
@@ -182,7 +182,7 @@ These labels indicate miscellaneous issue types or statuses that are common or i
 
 * **`Awesome`**
 
-  The pull request implements an especially well-crafted solution, or a very difficult but necessary change.
+  The pull request implements an especially well-crafted solution or a very difficult but necessary change.
 
 * **`Help Wanted`**
 
