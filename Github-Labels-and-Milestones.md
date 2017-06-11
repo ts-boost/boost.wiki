@@ -97,3 +97,9 @@ Severity labels are almost always only applied to issues labeled `Bug`.
 * **`Medium Severity`**
 
   The issue reports cosmetic items, formatting, spelling, etc.
+
+### Functional Area
+
+Many major components of Boost have corresponding Github labels. These labels are applied to all issues and pull requests as is reasonably appropriate. They are useful in organizing issues and pull requests according to the source code relevant to the issues or to the source code changed by pull requests.
+
+* **`Core`**
