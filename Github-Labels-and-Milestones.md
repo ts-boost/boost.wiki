@@ -1,4 +1,4 @@
-TS-Boost uses several label categories, as well as milestones, to triage incoming issues and pull requests in the Github issue tracker. Labels are used to sort issues by type, priority, severity, status, and functional area, functional group, and targeted release and pull requests by status, functional area, functional group, type of change, and test status.
+TS-Boost uses several label categories, as well as milestones, to triage incoming issues and pull requests in the Github issue tracker. Labels are used to sort issues by type, priority, severity, status, and functional area, functional category, and targeted release and pull requests by status, functional area, functional category, type of change, and test status.
 
 Milestones are used to indicate whether an issue is fully triaged or is scheduled to be fixed by TS-Boost in an upcoming "session".
 
@@ -28,7 +28,7 @@ TS-Boost uses milestones to indicate which issues are blocked on submitter or up
 
 Labels are used to sort and describe issues and pull requests. Some labels are usually reserved for one or the other, though most labels may be applied to both.
 
-New issues will receive at least one label and a milestone, and new pull requests will receive at least one label. Except for the [functional area](#functional-area) and [functional group](#functional-group) label categories, issues will generally receive only up to one level per category.
+New issues will receive at least one label and a milestone, and new pull requests will receive at least one label. Except for the [functional area](#functional-area) and [functional category](#functional-category) label categories, issues will generally receive only up to one level per category.
 
 ### Type
 
@@ -103,3 +103,7 @@ Severity labels are almost always only applied to issues labeled `Bug`.
 Many major components of Boost have corresponding Github labels. These labels are applied to all issues and pull requests as is reasonably appropriate. They are useful in organizing issues and pull requests according to the source code relevant to the issues or to the source code changed by pull requests.
 
 * **`Core`**
+
+### Functional Category
+
+These labels sort issues and pull requests according to the internal Boost categories.
