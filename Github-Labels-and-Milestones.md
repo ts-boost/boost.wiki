@@ -1,0 +1,25 @@
+TS-Boost uses several label categories, as well as milestones, to triage incoming issues and pull requests in the Github issue tracker. Labels are used to sort issues by type, priority, severity, status, and functional area, and targeted release and pull requests by status, functional area, type of change, and test status.
+
+Milestones are used to indicate whether an issue is fully triaged or is scheduled to be fixed by TS-Boost in an upcoming "session".
+
+## Milestones
+
+All issues are assigned to a milestone, whereas pull requests are almost never assigned to a milestone as the mean lifetime of pull requests is short enough that there is no need to track them temporarily.
+
+TS-Boost uses milestones to indicate which issues are blocked on submitter or upstream actions, approved, or scheduled to be fixed or implemented in an upcoming "session". If an issue is not attached to a milestone, you’re welcome to work on it at your own desire and convenience. If it is attached to a milestone and you have already begun working on it or have a solution in mind or have other ideas related to the issue, you are encouraged to coordinate with the assignee via the Github issue tracker to create the best possible solution or implementation.
+
+* **`Approved`**
+
+  The issue has been validated and has all the necessary information.
+
+* **`Blocked`**
+
+  The issue is waiting on actions by parties outside of TS-Boost, such as receiving more information from the submitter or resolution of an upstream issue. This milestone is usually applied in conjunction with the labels `Info Needed`, `Question`, `Expected Behavior`, `Won’t Fix for Now`, or `Upstream Bug`.
+
+* **`Under Review`**
+
+  The issue is having further validation done by a TS-Boost engineer.
+
+* **`<Session>`**
+
+  The issue is being actively worked on by a TS-Boost engineer. Session milestones names are constructed by from the next release’s codename and the number of sessions until that release is made. For example, if the next release’s codename is `Bridge` and there are five sessions until that release, the corresponding session milestone will be called `Bridge 5`.
