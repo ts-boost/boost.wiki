@@ -77,3 +77,23 @@ An issue’s priority is relative to its [functional area](#functional-area). If
 * **`P4`**
 
   The issue will not be seen by most users. Usually, the issue is a very specific use case or corner case.
+
+### Severity
+
+Severity labels are almost always only applied to issues labeled `Bug`.
+
+* **`Blocker`**
+
+  The issue is blocking an impending release.
+
+* **`Critical`**
+
+  The issue causes data loss, crashes or hangs Boost processes, makes the system unresponsive, etc.
+
+* **`High Severity`**
+
+  The issue reports incorrect functionality, bad functionality, a confusing user experience, etc.
+
+* **`Medium Severity`**
+
+  The issue reports cosmetic items, formatting, spelling, etc.
