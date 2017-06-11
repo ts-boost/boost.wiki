@@ -23,3 +23,21 @@ TS-Boost uses milestones to indicate which issues are blocked on submitter or up
 * **`<Session>`**
 
   The issue is being actively worked on by a TS-Boost engineer. Session milestones names are constructed by from the next release’s codename and the number of sessions until that release is made. For example, if the next release’s codename is `Bridge` and there are five sessions until that release, the corresponding session milestone will be called `Bridge 5`.
+
+## Labels
+
+Labels are used to sort and describe issues and pull requests. Some labels are usually reserved for one or the other, though most labels may be applied to both.
+
+New issues will receive at least one label and a milestone, and new pull requests will receive at least one label. Except for the [functional area](#functional-area) and [functional group](#functional-group) label categories, issues will generally receive only up to one level per category.
+
+### Type
+
+Issues are categorized into one of several types. Type labels are almost never used for pull requests. Github treats pull requests like issues in many ways, so a pull request could be considered an issue with an implicit `Pull Request` type label applied.
+
+* **`Feature`**
+
+  The issue is a request for new functionality including changes, enhancement, refactors, etc.
+
+* **`Bug`**
+
+  The issue documents broken, incorrect, or confusing behavior. The label is always accompanied by a [severity label](#severity)
