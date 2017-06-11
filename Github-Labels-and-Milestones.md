@@ -175,3 +175,27 @@ These labels relate to the status of the automated tests that run upon pull requ
 * **`Tests Passed`**
 
   The pull request has passed all tests even though some test results were negative. Sometimes the automated testing infrastructure will encounter internal errors unrelated to the code change in the pull request that cause test runs to fail. These errors can be caused by cloud host and network issues.
+
+### Other
+
+These labels indicate miscellaneous issue types or statuses that are common or important enough to be tracked and sorted with labels.
+
+* **`Awesome`**
+
+  The pull request implements an especially well-crafted solution, or a very difficult but necessary change.
+
+* **`Help Wanted`**
+
+  The issue appears to have a simple solution. Issues having this label is a good starting place for new contributors to TS-Boost.
+
+* **`Needs Testcase`**
+
+  The issue or pull request relates to a feature that needs test coverage. The pull request containing the tests should reference this issue or pull request having this label, whereupon the label should be removed.
+
+* **`Regression`**
+
+  The issue is a bug that breaks functionality known to work in previous releases.
+
+* **`<Release>`**
+
+  The issue is scheduled to be implemented by `<Release>`.
