@@ -143,3 +143,23 @@ Status labels are used to define and track the state of issues and pull requests
 * **`Won’t Fix for Now`**
 
   The issue is legitimate, but it is not something the TS-Boost team is currently able or willing to fix or implement. Issues having this label may be revisited in the future.
+
+### Type of Change
+
+Every pull request should receive a change label. These labels measure the quantity of change as well as the significance of the change. The amount of change and the importance of the code area changed are considered, but often the depth of the secondary code review required and the potential repercussions of the change may also advise the label choice.
+
+* **`Minor Change`**
+
+  - Less than 64 lines changed.
+
+* **`Medium Change`**
+
+  - Less than 256 lines changed.
+
+* **`Master Change`**
+
+  - More than 256 lines changed.
+
+* **`Expert Change`**
+
+  - Needs specialized, in-depth review.
